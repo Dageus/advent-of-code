@@ -10,10 +10,10 @@ So have fun reading my solutions. Not all days are completed due to tight projec
 
 At the time I was learning Go, so I decided to code AoC entirely in Go (despite forgetting to do some day)
 
-See [2024](./2024/)
+See [2024](./go/2024/)
 
 ### 2025
 
 This time, I'm going to try to get into Rust, while mixing Go to just get into the "AoC mindset"
 
-See [2025](./2025/)
+See [2025](./go/2025/)
