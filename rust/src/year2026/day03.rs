@@ -108,7 +108,7 @@ mod tests {
     }
 
     #[test]
-    fn part2_example() {
+    fn part2_input() {
         assert_eq!(part2(&parse(INPUT)), 5);
     }
 }
