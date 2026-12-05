@@ -51,7 +51,7 @@ fn main() {
     let mut total = Duration::ZERO;
 
     let selected = solutions![
-        year2026: day01, day02, day03, day04;
+        year2026: day01, day02, day03, day04, day05;
     ]
     .into_iter()
     .filter(|s| year.is_none_or(|y| y == s.year))
