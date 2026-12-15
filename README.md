@@ -17,3 +17,9 @@ See [2024](./go/2024/)
 This time, I'm going to try to get into Rust, while mixing Go to just get into the "AoC mindset"
 
 See [2025](./go/2025/)
+
+### 2026
+
+After inevitably getting into Rust, I tried to solve year 2026 using only Rust.
+
+See [2026](./rust/src/2026)
